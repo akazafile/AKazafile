@@ -1,0 +1,6 @@
+{
+  "name": "AK File",
+  "description": "Automated digital license key storefront with Paystack Bank Transfer checkout, webhook verification, instant key delivery, and a secure admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
